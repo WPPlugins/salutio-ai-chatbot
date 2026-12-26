@@ -1,0 +1,442 @@
+# Copyright (C) 2026 Chatyx
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Salutio AI Chatbot for Chatyx 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/salutio-ai-chatbot\n"
+"Last-Translator: Chatyx\n"
+"Language-Team: Chatyx\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-25T23:21:21+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: salutio-ai-chatbot\n"
+
+#. Plugin Name of the plugin
+#: salutio-ai-chatbot.php:3
+msgid "Salutio AI Chatbot for Chatyx"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: salutio-ai-chatbot.php:4
+msgid "https://chatyx.fr/integrations"
+msgstr ""
+
+#. Description of the plugin
+#: salutio-ai-chatbot.php:5
+msgid "The official WordPress plugin of Chatyx: add your Chatyx AI chatbot without touching code, as a floating chat bubble on every page or a chat embedded in a page with the [chatyx] shortcode."
+msgstr ""
+
+#. Author of the plugin
+#: salutio-ai-chatbot.php:9
+#: includes/class-chatyx-admin.php:75
+#: includes/class-chatyx-admin.php:76
+#: includes/class-chatyx-admin.php:324
+msgid "Chatyx"
+msgstr ""
+
+#. Author URI of the plugin
+#: salutio-ai-chatbot.php:10
+msgid "https://chatyx.fr/"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:109
+msgid "Copied"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:110
+msgid "Select the text and copy it manually."
+msgstr ""
+
+#. translators: %s: chatbot ID.
+#: includes/class-chatyx-admin.php:112
+#, php-format
+msgid "Chatbot ID found: %s"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:113
+msgid "No chatbot ID found in this text yet."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:127
+#: includes/class-chatyx-admin.php:396
+msgid "Settings"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:149
+msgid "Chatyx is installed. Add your chatbot ID to show the chat on your site."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:151
+msgid "Set up Chatyx"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:166
+msgid "This text describes the Chatyx chat. Adapt it to how you use the chat (for example, if you collect contact details with it) before adding it to your privacy policy."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:167
+msgid "Suggested text:"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:168
+msgid "This website uses Chatyx to provide a chat assistant. When the chat is displayed, your browser loads it from Chatyx servers, which receive technical data such as your IP address and the address of the page. When you use the chat, your messages, and any details you choose to share in it (for example your name, email address or phone number), are sent to Chatyx to generate answers and to pass your request on to us."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:169
+msgid "The chat asks for your consent before keeping a conversation identifier and your conversation history in your browser."
+msgstr ""
+
+#. translators: %s: URL of the Chatyx privacy policy.
+#: includes/class-chatyx-admin.php:172
+#, php-format
+msgid "Chatyx privacy policy: %s"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:186
+msgid "You are not allowed to change Chatyx settings."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:213
+msgid "Not set up yet."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:214
+msgid "Add the ID of your Chatyx chatbot below, then turn the chat on."
+msgstr ""
+
+#. translators: %s: chatbot name.
+#: includes/class-chatyx-admin.php:223
+#, php-format
+msgid "Chatyx found your chatbot “%s” and accepts this site’s domain."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:225
+msgid "Chatyx found your chatbot and accepts this site’s domain."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:229
+msgid "Connected."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:229
+msgid "Ready, but turned off."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:238
+msgid "Chatbot not found."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:239
+msgid "Chatyx does not know this ID, so the chat is not shown on your site. Copy the ID again from the Installation tab of your chatbot."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:247
+msgid "Domain not allowed."
+msgstr ""
+
+#. translators: %s: site origin, e.g. https://example.com
+#: includes/class-chatyx-admin.php:250
+#, php-format
+msgid "This chatbot only accepts some domains, and %s is not one of them: the chat would not answer here. In Chatyx, open the Installation tab of the chatbot, add this address to the Allowed domains, then check again."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:261
+msgid "Could not reach Chatyx."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:262
+msgid "The chatbot could not be verified right now. If the chat is on, it is still loaded on your site. Try again in a few minutes."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:270
+msgid "Not verified yet."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:271
+msgid "The ID looks valid, but Chatyx has not confirmed it yet. Use “Check again”."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:277
+msgid "The chat is turned off: nothing from Chatyx is loaded on your site."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:316
+msgid "Functional"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:317
+msgid "Preferences"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:318
+msgid "Statistics"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:319
+msgid "Marketing"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:327
+msgid "Chatyx answers your visitors day and night with an AI chatbot trained on your website and documents, and collects the contact details of people who want to be called back. You create and manage the chatbot in Chatyx; this plugin shows it on your site."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:330
+msgid "Open my Chatyx dashboard"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:330
+#: includes/class-chatyx-admin.php:331
+#: includes/class-chatyx-admin.php:382
+#: includes/class-chatyx-admin.php:384
+#: includes/class-chatyx-admin.php:484
+#: includes/class-chatyx-admin.php:485
+#: includes/class-chatyx-admin.php:497
+#: includes/class-chatyx-admin.php:505
+#: includes/class-chatyx-admin.php:507
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:331
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:343
+msgid "Status"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:352
+msgid "Chat on this site:"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:353
+msgid "on"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:353
+msgid "off"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:358
+msgid "floating bubble on every page"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:359
+msgid "only where the [chatyx] shortcode is placed"
+msgstr ""
+
+#. translators: 1: date and time, 2: site origin.
+#: includes/class-chatyx-admin.php:368
+#, php-format
+msgid "Last check: %1$s, for %2$s"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:380
+msgid "Check again"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:382
+msgid "Open this chatbot in Chatyx"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:384
+msgid "View my site"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:390
+msgid "The Chatyx HTML code is also inserted with WPCode (Code Snippets > Header & Footer). Remove it there: the plugin now adds the chat, and the code would otherwise be loaded twice."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:401
+msgid "Chatbot ID"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:404
+msgid "In Chatyx, open your chatbot, go to the Installation tab and copy the embed code. Paste the whole code or just the ID: the plugin finds the ID. This ID is public (it appears in your pages), it is not a password."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:413
+msgid "Show the chat on my site"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:415
+msgid "When this is off, nothing from Chatyx is loaded on your site. Your settings are kept."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:419
+msgid "Where to show it"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:423
+msgid "Floating bubble on every page"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:424
+msgid "A chat button in the corner of all public pages, with the colours and texts set in Chatyx."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:430
+msgid "Only where I place the [chatyx] shortcode"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:431
+msgid "The chat appears inside a page, for example a contact, help or FAQ page."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:437
+msgid "Cookie banner (optional)"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:441
+msgid "Wait for the visitor’s consent before loading the chat"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:442
+msgid "Nothing is requested from Chatyx until the visitor accepts the category below in a cookie banner that supports the WP Consent API. Without such a banner, the chat stays hidden. Developers can also call window.chatyxWp.load()."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:446
+msgid "Consent category"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:454
+msgid "The WP Consent API plugin is not active: unless your site calls window.chatyxWp.load(), the chat will not be shown."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:456
+msgid "In any case, the chat asks visitors for their consent before keeping a conversation in their browser."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:459
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:464
+msgid "Put the chat inside a page"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:465
+msgid "Add this shortcode to a page (in the block editor, use a Shortcode block). The chat must be turned on above."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:468
+msgid "Copy"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:471
+msgid "<code>[chatyx height=\"700px\"]</code> sets the height (200 to 1600 px, or 30vh to 100vh). Default: 600px."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:472
+msgid "<code>[chatyx bot_id=\"…\"]</code> shows another of your chatbots on that page."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:473
+msgid "One chat per page: on a page with the shortcode, the floating bubble is not shown."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:480
+msgid "Get started in 1 minute"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:483
+msgid "Create your free Chatyx account."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:484
+msgid "Create a free account"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:485
+msgid "Already registered?"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:485
+msgid "Log in"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:487
+msgid "Create your chatbot and give it your website or documents to learn from."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:488
+msgid "In the Installation tab of the chatbot, copy the embed code."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:489
+msgid "Paste it in “Chatbot ID”, turn the chat on and save."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:490
+msgid "Open your site in a private window to see the chat. Conversations and contacts appear in your Chatyx dashboard."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:495
+msgid "Free and paid plans"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:496
+msgid "The plugin is free. Chatyx has a free plan to get started; your plan sets your usage allowance and the available options. Everything is managed in your Chatyx account."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:497
+msgid "See the plans"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:501
+msgid "Data and privacy"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:502
+msgid "When the chat is on, your visitors’ browsers load it from chatbot.chatyx.fr and send their messages to Chatyx. This screen contacts Chatyx only to check your chatbot ID, sending the ID and your site’s address."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:503
+msgid "A suggested text for your privacy policy is available in Settings > Privacy."
+msgstr ""
+
+#: includes/class-chatyx-admin.php:505
+msgid "Chatyx privacy policy"
+msgstr ""
+
+#: includes/class-chatyx-admin.php:507
+msgid "Terms of use"
+msgstr ""
+
+#: includes/class-chatyx-frontend.php:247
+msgid "Chatyx: the chat is turned off in Chatyx settings, so it is not shown here."
+msgstr ""
+
+#: includes/class-chatyx-frontend.php:254
+msgid "Chatyx: the bot_id of this shortcode is not a valid chatbot ID."
+msgstr ""
+
+#: includes/class-chatyx-frontend.php:259
+msgid "Chatyx chat (shown on the published page)"
+msgstr ""
+
+#: includes/class-chatyx-frontend.php:263
+msgid "Chatyx: this chatbot cannot be shown. Check its ID in Chatyx settings."
+msgstr ""
+
+#: includes/class-chatyx-frontend.php:268
+msgid "Chatyx: only one embedded chat can be shown per page. This one is skipped."
+msgstr ""
+
+#: includes/class-chatyx-frontend.php:279
+msgid "The chat is temporarily unavailable. Please try again later."
+msgstr ""
+
+#: includes/class-chatyx-frontend.php:280
+msgid "Loading the chat…"
+msgstr ""
+
+#: includes/class-chatyx-settings.php:233
+msgid "This does not look like a Chatyx chatbot ID. Copy it from the Installation tab of your chatbot in Chatyx: it looks like 1b9d6bcd-bbfd-4b2d-9b5d-ab8dfbbd4bed. The previous value was kept."
+msgstr ""
+
+#: includes/class-chatyx-settings.php:248
+msgid "Add your chatbot ID before turning the chat on."
+msgstr ""

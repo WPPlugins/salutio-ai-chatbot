@@ -1,0 +1,314 @@
+/**
+ * Chatyx for WordPress — settings screen.
+ * License: GPL-2.0-or-later.
+ */
+.chatyx-admin {
+	--chatyx-purple: #7b40f1;
+	--chatyx-purple-dark: #5b23d1;
+	--chatyx-purple-soft: #f4eeff;
+	max-width: 1240px;
+}
+
+.chatyx-admin__title {
+	display: flex;
+	align-items: center;
+	margin: 12px 0 8px;
+	padding: 0;
+}
+
+.chatyx-admin__title img {
+	display: block;
+	width: 160px;
+	height: auto;
+}
+
+.chatyx-admin__intro {
+	max-width: 760px;
+	margin: 0 0 12px;
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.chatyx-admin__links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 16px;
+}
+
+.chatyx-admin__layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 20px;
+	align-items: start;
+}
+
+@media (min-width: 1100px) {
+	.chatyx-admin__layout {
+		grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+	}
+}
+
+.chatyx-card {
+	margin: 0 0 20px;
+	padding: 20px 24px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.chatyx-card h2 {
+	margin: 0 0 12px;
+	font-size: 16px;
+}
+
+.chatyx-card p {
+	font-size: 13px;
+	line-height: 1.6;
+}
+
+/* Status */
+.chatyx-status {
+	border-left-width: 4px;
+}
+
+.chatyx-status--ok {
+	border-left-color: #00a32a;
+}
+
+.chatyx-status--warning {
+	border-left-color: #dba617;
+}
+
+.chatyx-status--error {
+	border-left-color: #d63638;
+}
+
+.chatyx-status--neutral {
+	border-left-color: var(--chatyx-purple);
+}
+
+.chatyx-status__line {
+	margin: 0 0 8px;
+	font-size: 14px !important;
+}
+
+.chatyx-status__dot {
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	margin-right: 6px;
+	border-radius: 50%;
+	background: var(--chatyx-purple);
+	vertical-align: middle;
+}
+
+.chatyx-status--ok .chatyx-status__dot {
+	background: #00a32a;
+}
+
+.chatyx-status--warning .chatyx-status__dot {
+	background: #dba617;
+}
+
+.chatyx-status--error .chatyx-status__dot {
+	background: #d63638;
+}
+
+.chatyx-status__details {
+	margin: 0 0 12px;
+	color: #50575e;
+}
+
+.chatyx-status__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px;
+}
+
+.chatyx-status__actions form {
+	margin: 0;
+}
+
+.chatyx-status__warning {
+	margin: 12px 0 0;
+	padding: 8px 12px;
+	border-left: 4px solid #dba617;
+	background: #fcf9e8;
+}
+
+/* Form */
+.chatyx-field {
+	margin: 0 0 20px;
+	padding: 0;
+	border: 0;
+}
+
+.chatyx-field__label {
+	display: block;
+	margin: 0 0 6px;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.chatyx-field__input {
+	width: 100%;
+	max-width: 460px;
+}
+
+.chatyx-field__feedback {
+	min-height: 1em;
+	margin: 4px 0 0 !important;
+}
+
+.chatyx-field__feedback.is-ok {
+	color: #007017;
+}
+
+.chatyx-field__feedback.is-error {
+	color: #b32d2e;
+}
+
+.chatyx-choice {
+	display: flex;
+	gap: 8px;
+	align-items: flex-start;
+	margin: 0 0 10px;
+}
+
+.chatyx-choice input {
+	margin-top: 3px;
+}
+
+.chatyx-choice .description {
+	display: block;
+}
+
+.chatyx-indent {
+	margin-left: 24px;
+}
+
+.chatyx-indent label {
+	margin-right: 8px;
+}
+
+.chatyx-advanced summary {
+	margin: 0 0 12px;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+/* Switch: a native checkbox, drawn as a toggle. */
+.chatyx-switch {
+	position: relative;
+	display: inline-flex;
+	gap: 10px;
+	align-items: center;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.chatyx-switch input {
+	position: absolute;
+	z-index: 1; /* the real checkbox stays the click target, above its track */
+	width: 44px;
+	height: 24px;
+	margin: 0;
+	opacity: 0;
+	cursor: pointer;
+}
+
+.chatyx-switch__track {
+	position: relative;
+	flex: 0 0 auto;
+	width: 44px;
+	height: 24px;
+	border-radius: 24px;
+	background: #8c8f94;
+	transition: background-color 0.15s ease;
+}
+
+.chatyx-switch__track::after {
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #fff;
+	content: "";
+	transition: transform 0.15s ease;
+}
+
+.chatyx-switch input:checked + .chatyx-switch__track {
+	background: var(--chatyx-purple);
+}
+
+.chatyx-switch input:checked + .chatyx-switch__track::after {
+	transform: translateX(20px);
+}
+
+.chatyx-switch input:focus-visible + .chatyx-switch__track {
+	outline: 2px solid var(--chatyx-purple-dark);
+	outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.chatyx-switch__track,
+	.chatyx-switch__track::after {
+		transition: none;
+	}
+}
+
+/* Shortcode */
+.chatyx-copy {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.chatyx-copy code {
+	padding: 4px 8px;
+	font-size: 14px;
+}
+
+.chatyx-list {
+	margin-left: 18px;
+	list-style: disc;
+}
+
+/* Getting started */
+.chatyx-steps {
+	margin-left: 20px;
+}
+
+.chatyx-steps li {
+	margin-bottom: 12px;
+	line-height: 1.6;
+}
+
+.chatyx-steps .button {
+	margin-top: 6px;
+}
+
+.chatyx-steps__alt {
+	display: block;
+	margin-top: 6px;
+	color: #50575e;
+}
+
+.chatyx-admin .button-primary {
+	border-color: var(--chatyx-purple);
+	background: var(--chatyx-purple);
+}
+
+.chatyx-admin .button-primary:hover,
+.chatyx-admin .button-primary:focus {
+	border-color: var(--chatyx-purple-dark);
+	background: var(--chatyx-purple-dark);
+}
